@@ -1,0 +1,12 @@
+# Training + augmentation
+ultralytics>=8.3.0
+albumentations>=2.0.0
+opencv-python-headless>=4.9.0
+psutil>=5.9.0
+
+# Live dashboard
+streamlit>=1.37.0
+plotly>=5.22.0
+pandas>=2.2.0
+yt-dlp>=2024.8.6
+openai>=1.40.0
